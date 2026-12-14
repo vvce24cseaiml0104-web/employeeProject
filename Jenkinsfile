@@ -36,7 +36,7 @@ pipeline {
 
         stage('Docker Build') {
             steps {
-                bat 'docker build -t employee-project .'
+                bat '"C:\\Users\\Madhu Priya\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin\\docker.exe" build -t employee-project .'
             }
         }
     }
